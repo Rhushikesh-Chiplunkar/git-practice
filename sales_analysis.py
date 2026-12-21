@@ -1,4 +1,4 @@
-sales = [1000, 2000, 1500, 3000]
+sales = [1000, 2000, 1500, 3000, 4000]
 
 total = sum(sales)
 average = total / len(sales)
